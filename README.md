@@ -172,8 +172,8 @@ Bench-test with the propellers off. Fly where it’s legal and away from people;
 
 ## Author
 
-Made by **Geevarghese K Thomas**. Airframe sits alongside [Pinout](https://pinout.itgg.space), the [ESP32 Workshop](https://esp32.itgg.space), the [Flipper Zero Workshop](https://flipper.itgg.space) and the [Pi 5 Workshop](https://rpi5.itgg.space).
+Made by **Geevarghese K Thomas**. Read about the project on [my portfolio’s Airframe page](https://www.itgg.space/projects/airframe.html). Airframe sits alongside [Pinout](https://pinout.itgg.space), the [ESP32 Workshop](https://esp32.itgg.space), the [Flipper Zero Workshop](https://flipper.itgg.space) and the [Pi 5 Workshop](https://rpi5.itgg.space).
 
-<p><a href="https://www.itgg.space/"><img src="images/buttons/portfolio.png" alt="Portfolio: itgg.space" height="44"></a>&nbsp;<a href="https://www.linkedin.com/in/geevarghese-k-thomas"><img src="images/buttons/linkedin.png" alt="LinkedIn" height="44"></a>&nbsp;<a href="https://github.com/geevarghesekthomas84-sys"><img src="images/buttons/github.png" alt="GitHub" height="44"></a>&nbsp;<a href="https://buymeacoffee.com/geevarghes2"><img src="images/buttons/coffee.png" alt="Buy me a coffee" height="44"></a></p>
+<p><a href="https://www.itgg.space/projects/airframe.html"><img src="images/buttons/portfolio.png" alt="Airframe on my portfolio, itgg.space" height="44"></a>&nbsp;<a href="https://www.linkedin.com/in/geevarghese-k-thomas"><img src="images/buttons/linkedin.png" alt="LinkedIn" height="44"></a>&nbsp;<a href="https://github.com/geevarghesekthomas84-sys"><img src="images/buttons/github.png" alt="GitHub" height="44"></a>&nbsp;<a href="https://buymeacoffee.com/geevarghes2"><img src="images/buttons/coffee.png" alt="Buy me a coffee" height="44"></a></p>
 
 <sub>Pictures and text in this repository © Geevarghese K Thomas, all rights reserved. All product names, logos and brands belong to their owners; Airframe is not affiliated with or endorsed by any of them.</sub>
